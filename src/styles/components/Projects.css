@@ -1,0 +1,82 @@
+.projects {
+  background-color: var(--bg-color);
+}
+
+.project-item {
+  background-color: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px var(--shadow);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.project-item h3 {
+  color: var(--primary-color);
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.tech-tag {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.project-features {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.feature {
+  background-color: var(--bg-color);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+  transition: transform 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateX(5px);
+}
+
+.feature h4 {
+  color: var(--primary-color);
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.feature p {
+  line-height: 1.8;
+  text-align: justify;
+  color: var(--text-color);
+}
+
+@media (max-width: 768px) {
+  .project-item {
+    padding: 1.5rem;
+  }
+
+  .project-item h3 {
+    font-size: 1.5rem;
+  }
+
+  .feature {
+    padding: 1.2rem;
+  }
+}
+
+
